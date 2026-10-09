@@ -1,6 +1,10 @@
 <h1 align="center">🖐️ AI Hand-Gesture PC Controller</h1>
 
 <p align="center">
+  <img src="screenshot.png" alt="AI Hand Gesture Controller in Action" width="600"/>
+</p>
+
+<p align="center">
   A Computer Vision-powered desktop application that allows you to control your Windows mouse, scroll, and click using real-time hand gestures.
 </p>
 
