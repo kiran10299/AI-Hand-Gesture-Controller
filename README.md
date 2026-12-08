@@ -1,10 +1,17 @@
 <h1 align="center">🖐️ AI Hand-Gesture PC Controller</h1>
 
-
+<p align="center">
+  <a href="https://kiran10299.github.io/gesture.html"><img alt="Live Browser Lab" src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Gesture%20OS-e879f9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="MediaPipe" src="https://img.shields.io/badge/Google-MediaPipe%20Hands-00A98F?style=for-the-badge"/>
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-HUD%20Overlay-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+</p>
 
 <p align="center">
   A Computer Vision-powered desktop application that allows you to control your Windows mouse, scroll, and click using real-time hand gestures.
 </p>
+
+> **Try it in your browser with zero camera needed:** Test 21-landmark hand kinematics, yellow-zone air scroll, and SLAM HIL control at **[kiran10299.github.io/gesture.html](https://kiran10299.github.io/gesture.html)**!
 
 ## 🚀 Features
 
